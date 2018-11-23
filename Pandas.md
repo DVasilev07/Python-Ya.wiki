@@ -4,4 +4,5 @@ http://pandas.pydata.org/pandas-docs/stable/tutorials.html
 
 ## Ссылки
 https://devpractice.ru/pandas-indexing-part3/
+
 https://devpractice.ru/pandas-work-with-nan-part4/
